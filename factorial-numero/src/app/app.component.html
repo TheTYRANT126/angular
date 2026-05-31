@@ -1,0 +1,18 @@
+<main class="page">
+  <section class="panel">
+    <h1>Calcular factorial</h1>
+
+    <label>
+      Numero
+      <input type="number" min="0" step="1" [(ngModel)]="numero">
+    </label>
+
+    @if (esValido) {
+      <div class="result">
+        Factorial: <strong>{{ resultado }}</strong>
+      </div>
+    } @else {
+      <p class="error">Ingrese un numero entero mayor o igual a cero.</p>
+    }
+  </section>
+</main>
